@@ -165,3 +165,4 @@ Ya OTP TTL server tərəfində yoxlanılmır (yalnız UI-dakı taymerə güvəni
 - **Risk-based testing:** Bank sahəsində prioritet "harada bug olsa zərər ən böyük olar?" sualı ilə müəyyən edilir. Bank girişində ən böyük zərər icazəsiz girişdir. Buna görə ilk üçlüyə həm bloklanma, həm də OTP-nin yan keçilməsini qoyardım.
 - **Əvvəlcə smoke:** Əsas axın işləmirsə, təhlükəsizlik testlərini də icra etmək mümkün olmur.
 - **Format validasiyası (sərhəd dəyərləri) sonrakı mərhələdədir:** Bu testlər API-də də aparılmalıdır, məsələn birbaşa 17 simvollu şifrə göndərməklə. Lakin onların riski daha aşağıdır, avtomatlaşdırılması isə asandır.
+

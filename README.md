@@ -1,4 +1,4 @@
-# AzPay Bank — QA tapşırığı
+# AzPay Bank
 
 Fiktiv "AzPay Bank" mobil tətbiqinin giriş ekranı üçün test analizi, köməkçi funksiyalar
 və [Petstore](https://petstore.swagger.io/) API üçün avtomatlaşdırılmış testlər.

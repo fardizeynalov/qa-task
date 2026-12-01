@@ -9,7 +9,6 @@ və [Petstore](https://petstore.swagger.io/) API üçün avtomatlaşdırılmış
 
 | Yol | Məzmun |
 |---|---|
-| `requirements.txt` | Tələblər və tapşırıq |
 | `docs/test-analysis.md` | Test analizi |
 | `docs/AI_USAGE.md` | AI istifadəsi haqqında qeydlər |
 | `src/main/java/code/` | Tapşırıq 2.1: funksiyalar və yoxlama skripti |
